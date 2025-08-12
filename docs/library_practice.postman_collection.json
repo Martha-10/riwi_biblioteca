@@ -1,0 +1,38 @@
+{
+	"info": {
+		"_postman_id": "a01daaa8-cacb-41f4-90d4-c2c0e48b35f4",
+		"name": "library_practice",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "46238350"
+	},
+	"item": [
+		{
+			"name": "get all",
+			"request": {
+				"method": "GET",
+				"header": []
+			},
+			"response": []
+		},
+		{
+			"name": "prestamo josefina",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:3000/loans/2",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "3000",
+					"path": [
+						"loans",
+						"2"
+					]
+				}
+			},
+			"response": []
+		}
+	]
+}
